@@ -209,6 +209,12 @@ public:
 	{
 		*this = source;
 	}
+
+	~DynamicIntArray()
+	{
+		delete pArray;
+		pArray = nullptr;
+	}
 	
 	DynamicIntArray& operator=(const DynamicIntArray& source)
 	{
