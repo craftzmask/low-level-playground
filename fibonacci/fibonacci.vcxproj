@@ -139,6 +139,10 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Chili.cpp" />
+    <ClCompile Include="Chili.h" />
+    <ClCompile Include="Database.cpp" />
+    <ClCompile Include="Database.h" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>

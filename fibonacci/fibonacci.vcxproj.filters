@@ -18,6 +18,18 @@
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Database.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Chili.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Chili.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Database.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="DynamicIntArray.h">
